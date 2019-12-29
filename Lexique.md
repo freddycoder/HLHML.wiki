@@ -20,5 +20,14 @@
 <tr>
 <td>égal à</td><td>Vérifie une égalité</td>
 </tr>
+<tr>
+<td>plus grand que</td><td>Vérifie si {Sujet} est plus grand que {Sujet}</td>
+</tr>
+<tr>
+<td>plus grand que</td><td>Vérifie si {Sujet} est plus grand que {Sujet}</td>
+</tr>
+<tr>
+<td>ne|n'|pas</td><td>Négation</td>
+</tr>
 </tbody>
 </table>
